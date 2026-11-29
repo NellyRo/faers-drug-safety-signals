@@ -1,0 +1,39 @@
+{
+  "quarters": [
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "report_versions_loaded": 3269380,
+  "report_versions_per_quarter": {
+    "2024Q4": 410849,
+    "2025Q1": 400514,
+    "2025Q2": 393130,
+    "2025Q3": 438512,
+    "2025Q4": 385288,
+    "2026Q1": 397224,
+    "2026Q2": 422459,
+    "2026Q3": 421404
+  },
+  "rejected_rows": {
+    "demo": 0,
+    "drug": 0,
+    "reac": 0,
+    "outc": 0
+  },
+  "distinct_caseids": 2893356,
+  "deleted_caseids_listed": 40657,
+  "cases_after_dedup": 2881294,
+  "analysis_cases": 2881143,
+  "suspect_drug_rows_kept": 4624928,
+  "share_suspect_drug_rows_rxnorm_mapped": 0.9874363449549918,
+  "distinct_ingredients": 5080,
+  "distinct_pts": 18856,
+  "drug_event_pairs": 1551505,
+  "outcome_pts_absent_from_data": []
+}

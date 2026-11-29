@@ -1,0 +1,57 @@
+{
+  "description": "SHA-256 pins for FAERS quarterly ASCII extracts and the OMOP reference set",
+  "pinned_utc": "2026-11-29T19:56:18Z",
+  "files": {
+    "faers_ascii_2024Q4.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2024Q4.zip",
+      "sha256": "3866a1ccc5b08fcbc35c333239efd651ca08fa861244ac90f73d46ca5b17ab59",
+      "bytes": 68830688
+    },
+    "faers_ascii_2025q1.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q1.zip",
+      "sha256": "51c1dc440733fbbb0b6913b5382ce5b9a3510642a0c6bfd6239d26aa18346b69",
+      "bytes": 67465250
+    },
+    "faers_ascii_2025q2.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q2.zip",
+      "sha256": "e731a72f1c85b79c5d86706d9f8708cc2f4cef75c0a9caac7c28074da02a9074",
+      "bytes": 64494817
+    },
+    "faers_ascii_2025q3.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025q3.zip",
+      "sha256": "a02b89ba6bc56e7c8c197f44389f1d3a816fe1bc2c1374b70a50dacf3d7012c3",
+      "bytes": 76715577
+    },
+    "faers_ascii_2025Q4.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2025Q4.zip",
+      "sha256": "1a31e6fdedd7442ffb0cd9d0dc8d2d27ee738e5ee2da34e629d82e47f8d418b6",
+      "bytes": 67144585
+    },
+    "faers_ascii_2026q1.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q1.zip",
+      "sha256": "ed36733361701ed5cf9bf240be4a360a765126e9ca06b3e5fd3fae7fe2ae5813",
+      "bytes": 64078040
+    },
+    "faers_ascii_2026q2.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q2.zip",
+      "sha256": "90213500721ecaf976ee45d8ad04aa2dbb80861d93c87fef67ccaf515919bf2a",
+      "bytes": 63223614
+    },
+    "faers_ascii_2026q3.zip": {
+      "url": "https://fis.fda.gov/content/Exports/faers_ascii_2026q3.zip",
+      "sha256": "8e08c7280389f3b18497646f267c0d1c74127cc19e0e2922be4808ef700b9d33",
+      "bytes": 62624514
+    },
+    "omopReferenceSet.rda": {
+      "url": "https://raw.githubusercontent.com/OHDSI/MethodEvaluation/v2.4.2/data/omopReferenceSet.rda",
+      "sha256": "8d0964fce92c557d98cb751ec2aea7c1e3e1643696231a177128579a5662fa15",
+      "bytes": 6872
+    }
+  },
+  "derived": {
+    "rxnav_ingredients.json": {
+      "source": "https://rxnav.nlm.nih.gov/REST (rxcui.json search=2, related.json tty=IN)",
+      "sha256": "2d2111cdcde97b9c474ad394f55cba01aaba6cd1626209d8a96eb12a51c40cf5"
+    }
+  }
+}
